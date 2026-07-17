@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "desapoint",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist -r https://github.com/agung42lp/desapoint.frontend.git"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.1",
+    "autoprefixer": "10.4.21",
+    "gh-pages": "6.3.0",
+    "laravel-vite-plugin": "2.0.1",
+    "postcss": "8.5.6",
+    "tailwindcss": "3.3.3",
+    "vite": "7.1.10",
+    "vue": "3.5.22"
+  },
+  "dependencies": {
+    "@inertiajs/vue3": "^2.2.15",
+    "@vueuse/motion": "^3.0.3",
+    "axios": "^1.13.1",
+    "gsap": "^3.13.0",
+    "vue-router": "4.6.3"
+  }
+}
